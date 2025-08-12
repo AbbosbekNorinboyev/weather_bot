@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: weather_bot
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/project?currentSchema=weather_bot
+    username: postgres
+    password: 2210
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database: postgresql
+
+  security:
+    user:
+      password: admin
+      name: admin
+
+  main:
+    allow-circular-references: true
+
+server:
+  port: 1199
